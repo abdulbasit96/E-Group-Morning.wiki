@@ -1,1 +1,1 @@
-`center`Copyright 2K17`/center`
+                                   Copyright 2K17
